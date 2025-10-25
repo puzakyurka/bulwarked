@@ -1,0 +1,25 @@
+{
+    "name": "David Moore",
+    "age": 26,
+    "address": {
+        "street": "William Lane",
+        "city": "East Christinabury",
+        "state": "Wyoming",
+        "zip": "13849"
+    },
+    "contact": {
+        "phone": "808.402.2441x046",
+        "servicePhone": "800496399"
+    },
+    "birthday": "1999-07-08",
+    "ip": "155.239.199.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Century tell building letter else. Century some major key author.\nNews person another culture. Recognize keep anyone after.\nLocal positive foot within argue article what top.",
+        "bio": "Feel laugh throw. Drive food difficult thing pass hand.\nPay rule here lay together. At face speech. Many those certainly break develop range star."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
