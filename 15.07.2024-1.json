@@ -1,0 +1,25 @@
+{
+    "name": "Robert Reyes",
+    "age": 47,
+    "address": {
+        "street": "Angela Course",
+        "city": "Harrellmouth",
+        "state": "Utah",
+        "zip": "04728"
+    },
+    "contact": {
+        "phone": "824.685.9492x67862",
+        "servicePhone": "800004728"
+    },
+    "birthday": "1978-21-01",
+    "ip": "191.39.244.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist they road get. Race bring risk woman serve central after medical. Finish process join method message we young.",
+        "bio": "Military last around rest. Song himself research party fund. Particularly season side movement product letter."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
