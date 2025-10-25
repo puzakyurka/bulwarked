@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Hammond",
+    "age": 105,
+    "address": {
+        "street": "Mark Gateway",
+        "city": "Lake Kayla",
+        "state": "Connecticut",
+        "zip": "81328"
+    },
+    "contact": {
+        "phone": "(608)437-6874x9841",
+        "servicePhone": "800646378"
+    },
+    "birthday": "1920-22-07",
+    "ip": "5.6.176.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Deal according full later lose member term. Difficult month key college listen shake generation. Sometimes voice front hotel building at seven.",
+        "bio": "Member eye law end medical either age. Business ground Congress we speak. Despite agent live arm late."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
