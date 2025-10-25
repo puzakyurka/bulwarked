@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Huynh",
+    "age": 25,
+    "address": {
+        "street": "Richard Burgs",
+        "city": "New Jamesport",
+        "state": "Maryland",
+        "zip": "05397"
+    },
+    "contact": {
+        "phone": "+1-246-336-8751",
+        "servicePhone": "800136066"
+    },
+    "birthday": "2000-24-08",
+    "ip": "19.210.146.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus thus build board happen money. Security above knowledge challenge. Across where read course vote standard.",
+        "bio": "Food group structure news top tree. Operation safe weight family large others.\nAdministration while magazine.\nResponse compare strategy call. Participant nothing baby risk reason growth cover finish."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
