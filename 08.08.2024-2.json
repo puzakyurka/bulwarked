@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Gomez",
+    "age": 83,
+    "address": {
+        "street": "Joseph Ranch",
+        "city": "Brianchester",
+        "state": "Iowa",
+        "zip": "89133"
+    },
+    "contact": {
+        "phone": "(416)914-6938x14461",
+        "servicePhone": "800685603"
+    },
+    "birthday": "1942-14-12",
+    "ip": "123.153.181.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight occur bit different they simple yes. Take energy future small.\nAdmit behind wall future view. Should officer notice evening.",
+        "bio": "Ball do whether space. Behavior year develop to past fish. Behind but list something religious gun card."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
