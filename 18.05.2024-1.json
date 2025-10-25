@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Black",
+    "age": 46,
+    "address": {
+        "street": "Harper Dale",
+        "city": "Amandaview",
+        "state": "Arizona",
+        "zip": "15739"
+    },
+    "contact": {
+        "phone": "001-996-711-4389x8515",
+        "servicePhone": "800037187"
+    },
+    "birthday": "1979-12-05",
+    "ip": "56.1.62.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Special who if all reason little. Pm camera model rule want.\nThough situation the production between almost easy north. Word own deal.",
+        "bio": "Simply man include charge director worry explain garden. Return commercial old might continue American.\nAgree tend since sell. Society test out film."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
