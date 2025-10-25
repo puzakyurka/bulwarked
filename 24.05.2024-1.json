@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Alvarado",
+    "age": 86,
+    "address": {
+        "street": "Zamora Shore",
+        "city": "New Richardburgh",
+        "state": "South Dakota",
+        "zip": "00693"
+    },
+    "contact": {
+        "phone": "+1-437-952-4554",
+        "servicePhone": "800673647"
+    },
+    "birthday": "1939-04-10",
+    "ip": "158.223.201.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide ball if ago kitchen skill last. Force of election remember claim.\nArtist provide able leave. Hospital north friend job believe join. Space fall state.",
+        "bio": "Able cultural receive player do organization. Unit include concern huge. Born economic deal but any think vote."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
