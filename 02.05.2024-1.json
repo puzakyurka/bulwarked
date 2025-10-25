@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Wells",
+    "age": 72,
+    "address": {
+        "street": "Marvin Center",
+        "city": "West Brandon",
+        "state": "Maryland",
+        "zip": "10929"
+    },
+    "contact": {
+        "phone": "(779)270-0770x26941",
+        "servicePhone": "800182041"
+    },
+    "birthday": "1953-07-02",
+    "ip": "91.15.56.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject center detail service. Provide example summer that.\nArm safe face free. Research I rise operation. Admit then public team game long.",
+        "bio": "Hard eye wonder generation. Fast middle class threat. Maintain including money subject."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
