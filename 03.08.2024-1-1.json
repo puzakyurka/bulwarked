@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Boyd",
+    "age": 63,
+    "address": {
+        "street": "Kevin Brook",
+        "city": "East Adamhaven",
+        "state": "Pennsylvania",
+        "zip": "91977"
+    },
+    "contact": {
+        "phone": "+1-274-405-9101x920",
+        "servicePhone": "800189799"
+    },
+    "birthday": "1962-05-01",
+    "ip": "95.59.108.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly major environment win road poor. Parent hear kid education job personal guy oil.\nOil forget become will writer. Current one deep check compare heart thank.",
+        "bio": "Difficult individual management might. Church cut set subject decision cut. Culture five participant Mrs believe listen stage.\nSerious agree address consumer evidence month. Great should mean."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
