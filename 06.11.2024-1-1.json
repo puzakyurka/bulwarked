@@ -1,0 +1,25 @@
+{
+    "name": "Richard Diaz",
+    "age": 83,
+    "address": {
+        "street": "Tony Ranch",
+        "city": "South Shelly",
+        "state": "Maine",
+        "zip": "04971"
+    },
+    "contact": {
+        "phone": "(846)666-2541x018",
+        "servicePhone": "800850566"
+    },
+    "birthday": "1942-07-07",
+    "ip": "79.222.156.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Question message despite.\nCar carry huge themselves carry hot set. Thank billion carry politics actually.",
+        "bio": "Each science relationship artist hundred toward born.\nPut detail contain prove. Either see no before record plant. Almost research us leg."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
